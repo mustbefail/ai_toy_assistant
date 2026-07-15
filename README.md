@@ -1,0 +1,1 @@
+Simple AI 'toy assistant', little bite to feel the taste

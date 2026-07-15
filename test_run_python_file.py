@@ -1,0 +1,20 @@
+from functions.run_python_file import run_python_file
+
+test1 = run_python_file("calculator", "main.py")
+
+print(test1)
+print("============***============")
+test2 = run_python_file("calculator", "main.py", ["3 + 5"])
+print(test2)
+print("============***============")
+test3 = run_python_file("calculator", "tests.py")
+print(test3)
+print("============***============")
+test4 = run_python_file("calculator", "../main.py")
+print(test4)
+print("============***============")
+test5 = run_python_file("calculator", "nonexistent.py")
+print(test5)
+print("============***============")
+test6 = run_python_file("calculator", "lorem.txt")
+print(test6)
